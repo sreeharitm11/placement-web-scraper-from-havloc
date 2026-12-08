@@ -1,0 +1,6 @@
+# Optional dependencies for live scraping and visual rendering
+# Core data processing and OpenXML report generation run with ZERO external dependencies (Python Standard Library).
+playwright>=1.40.0
+matplotlib>=3.8.0
+openpyxl>=3.1.2
+pandas>=2.1.0

@@ -1,0 +1,23 @@
+# Browser session & credentials
+chrome_profile/
+.env
+
+# Python virtual environment & cache
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Student, placement & institutional data
+*.xlsx
+*.xls
+*.csv
+*.json
+!config.json
+jd_files/
+
+# Generated outputs & screenshots
+*.png
+*.jpg
+*.jpeg
+*.html

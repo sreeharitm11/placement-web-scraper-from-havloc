@@ -1,0 +1,11 @@
+{
+  "institution": "Amrita School of Engineering, Bengaluru",
+  "batch": "2027",
+  "branches": [
+    "Computer Science and Engineering",
+    "Computer Science and Engineering - Artificial Intelligence",
+    "Artificial Intelligence and Data Science"
+  ],
+  "portal_base_url": "https://placements.haveloc.com/jobs",
+  "chrome_profile_dir": "chrome_profile"
+}
